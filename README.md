@@ -6,7 +6,7 @@ A live team availability dashboard where every team member can set their status 
 
 ## Project Links
 
-- **Live Demo:** [https://ais-pre-myqn6eeu6ppzarluiw7c3p-816883722213.asia-northeast1.run.app](https://ais-pre-myqn6eeu6ppzarluiw7c3p-816883722213.asia-northeast1.run.app)
+- **Live App on Render:** [https://team-pulse-2yy1.onrender.com](https://team-pulse-2yy1.onrender.com)
 - **GitHub Repository:** [https://github.com/sowbhagyapilli24-dot/team-pulse](https://github.com/sowbhagyapilli24-dot/team-pulse)
 - **Deploy to Render:** [Create the free Render service](https://render.com/deploy?repo=https://github.com/sowbhagyapilli24-dot/team-pulse)
 
