@@ -8,6 +8,7 @@ A live team availability dashboard where every team member can set their status 
 
 - **Live Demo:** [https://ais-pre-myqn6eeu6ppzarluiw7c3p-816883722213.asia-northeast1.run.app](https://ais-pre-myqn6eeu6ppzarluiw7c3p-816883722213.asia-northeast1.run.app)
 - **GitHub Repository:** [https://github.com/sowbhagyapilli24-dot/team-pulse](https://github.com/sowbhagyapilli24-dot/team-pulse)
+- **Deploy to Render:** [Create the free Render service](https://render.com/deploy?repo=https://github.com/sowbhagyapilli24-dot/team-pulse)
 
 ## Features
 
@@ -74,4 +75,4 @@ NODE_ENV=production npm start
 
 ## Deploy to Render
 
-The root `render.yaml` configures a free Node web service. Create a new Blueprint from this repository in Render and approve the `team-pulse` web service. Free instances use ephemeral storage, so status changes saved to `data/members.json` may be reset after a restart or redeploy.
+The root `render.yaml` configures a free Node web service. Use the Deploy to Render link above and approve the `team-pulse` web service. Free instances use ephemeral storage, so status changes saved to `data/members.json` may be reset after a restart or redeploy.
