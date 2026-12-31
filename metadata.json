@@ -1,0 +1,6 @@
+{
+  "name": "Team Pulse",
+  "description": "A real-time team availability tracker with live status toggling, notes, team summaries, and Server-Sent Events synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
